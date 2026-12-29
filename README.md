@@ -3,6 +3,8 @@
 
 Author: Brian Grant
 
+**Interactive Tableau dashboards:** [View on Tableau Public](https://public.tableau.com/views/PrescriptionPriorAuthorizationAnalytics/RealData) (two tabs: *Real Data* and *KPI Framework*)
+
 ## Overview
 Prior authorization (PA) helps pharmacy benefit managers and health plans control drug cost and confirm clinical appropriateness, but it also delays care and creates administrative work. This project looks at PA from two angles:
 
@@ -34,6 +36,13 @@ Channel, automation and timing values are generated from documented assumptions 
 
 ![Workflow mix and turnaround](visuals/epa_channel_mix_and_workflow_tat.png)
 
+## Tableau dashboards
+The key results are also published as two interactive dashboards on [Tableau Public](https://public.tableau.com/views/PrescriptionPriorAuthorizationAnalytics/RealData):
+- **Real Data:** headline KPIs (total requests, GLP-1 share, weighted approval rate, average standard response), top 10 drugs by PA volume, GLP-1 vs. biologic volume trend, approval rate by drug category, and average response time by carrier against the 72-hour benchmark.
+- **KPI Framework (simulated):** ePA share, touchless rate (all cases and ePA only), SLA compliance, workflow mix by drug class, median vs. 90th-percentile turnaround by workflow path, and share of volume vs. share of SLA breaches.
+
+Rates and response times use volume-weighted calculated fields, and the dashboard figures match the notebook results.
+
 ## Repository structure
 ```
 ├── notebooks/
@@ -52,7 +61,7 @@ pip install -r requirements.txt
 ```
 Open the notebooks from the `notebooks/` folder and run Notebook 1, then Notebook 2.
 
-**Tools:** Python (pandas, NumPy, matplotlib, seaborn), SQL (SQLite), Jupyter.
+**Tools:** Python (pandas, NumPy, matplotlib, seaborn), SQL (SQLite), Jupyter, Tableau.
 
 ## Limitations
 - The public data lists only each carrier's top codes and covers Washington State plans only.
